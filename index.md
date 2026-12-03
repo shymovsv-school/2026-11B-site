@@ -18,5 +18,13 @@ void function(String t) {
  1+1;
 }
 ```
+Insertion of the charts and diagrams using the mermaid syntaxis:
+```mermaid
+pie title Pets adopted by volunteers
+    "Dogs" : 386
+    "Cats" : 85
+    "Rats" : 15
+```
+
 
 
